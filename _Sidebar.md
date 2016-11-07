@@ -1,6 +1,6 @@
 [[Home]] <br>
 
-* [[Installation Instructions]]
+* [[Installation]]
 * [[Pleurobot in Gazebo]] 
 * [[RTAB-Map on Pleurobot]]
 * [[Gmapping on Pleurobot]]
